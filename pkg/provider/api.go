@@ -306,7 +306,7 @@ func newWithXOXC(authProvider auth.ValueAuth) *ApiProvider {
 			}
 
 			// Note: We intentionally do NOT use withTeamEndpointOption here.
-			// Using team-specific endpoints (e.g., https://mono-corporation.slack.com/api/)
+			// Using team-specific endpoints (e.g., https://your-workspace.slack.com/api/)
 			// breaks search.messages API which requires https://slack.com/api/
 			// The default slack.com endpoint works for all API calls including search.
 			api = slack.New(authProvider.SlackToken(),
